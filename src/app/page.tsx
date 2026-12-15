@@ -507,8 +507,9 @@ function Logistics() {
    REVIEWS
    Real patient reviews pulled verbatim from Rebecca's Zocdoc profile
    (4.9 average across 20 reviews, checked Dec 15, 2026). Becca asked for
-   every written review, so all of them appear in full, word for word
-   (typos included); the rating-only reviews have no text to show. The
+   every written review, so they appear in full, word for word (typos
+   included), except Matthieu I.'s one-line "It went great.", left out on
+   request; the rating-only reviews have no text to show. The
    couples review and the newest review lead, as she asked; the rest follow
    Zocdoc's own order. Attribution matches how Zocdoc displays each reviewer
    (first name + last initial, or initials), and "Verified patient" appears
@@ -567,12 +568,6 @@ function Reviews() {
       quote:
         "Rebecca is a great LCSW. I was going through very tough time with some thing that I really needed help on how to relate to my family. She was really able to help me hone in on how to clearly communicate my message which overall allowed me to read to achieve the results I needed. Rebecca, listens provides good perspectives??, and is thoughtful. I bemoan that I’m unable to afford her on a weekly basis?. Rebecca is the crème de la crème among mental health practitioners.",
       name: "Gerald A.",
-      verified: true,
-    },
-    {
-      quote:
-        "It went great.",
-      name: "Matthieu I.",
       verified: true,
     },
   ];
