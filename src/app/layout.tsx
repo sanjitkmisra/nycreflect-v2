@@ -158,7 +158,7 @@ export default function RootLayout({
                  Google ignores review markup a business publishes about
                  itself ("self-serving reviews") and flags it as a manual
                  action risk, so the block bought nothing and carried real
-                 downside. The 4.9/18 figure is still shown to humans on the
+                 downside. The 4.9/20 figure is still shown to humans on the
                  homepage, where it now links to the Zocdoc profile — the
                  third party that actually holds the reviews. Zocdoc is also
                  listed in sameAs above, which is the legitimate way to

@@ -106,7 +106,7 @@ function Hero() {
 
         {/* Compact trust line — occupies the space the removed intro left
             behind and puts real patient social proof above the fold. Links to
-            the Zocdoc source. Rating is her live 4.9 average across 18
+            the Zocdoc source. Rating is her live 4.9 average across 20
             reviews. */}
         <a
           href="https://www.zocdoc.com/professional/rebecca-silverman-lcsw-305331"
@@ -122,7 +122,7 @@ function Hero() {
           </span>
           <span>
             <strong className="text-text-primary font-medium">4.9</strong> from
-            18 verified reviews on{" "}
+            20 verified reviews on{" "}
             <span className="underline underline-offset-2 decoration-sand group-hover:text-sage transition-colors">
               Zocdoc
             </span>
@@ -506,9 +506,13 @@ function Logistics() {
 /* ==========================================================================
    REVIEWS
    Real patient reviews pulled verbatim from Rebecca's Zocdoc profile
-   (4.9 average across 18 reviews). Longer reviews are trimmed with an
-   ellipsis but never reworded; attribution matches how Zocdoc displays each
-   reviewer (first name + last initial, or initials). The section links back
+   (4.9 average across 20 reviews, checked Dec 15, 2026). Becca asked for
+   every written review, so all of them appear in full, word for word
+   (typos included); the rating-only reviews have no text to show. The
+   couples review and the newest review lead, as she asked; the rest follow
+   Zocdoc's own order. Attribution matches how Zocdoc displays each reviewer
+   (first name + last initial, or initials), and "Verified patient" appears
+   only where Zocdoc shows that label. The section links back
    to the source so anyone can verify. The peer-clinician endorsement closes
    it out as a distinct, professional voice — different proof, kept separate
    from the patient quotes.
@@ -531,26 +535,44 @@ function Reviews() {
   const reviews = [
     {
       quote:
-        "Rebecca Silverman is amazing. She is incredibly insightful, compassionate, professional, very calm and understanding. I never felt judged or pressured to talk … like I have a very intelligent friend.",
-      name: "JB",
+        "Rebecca is great, thoughtful, has good intuition about when to push and when to listen. As a result of couples therapy I’ve been recommending it to all of my friends, but I find myself actually just recommending her more than couples therapy itself. 11/10.",
+      name: "JR",
       verified: false,
     },
     {
       quote:
-        "She was really able to help me hone in on how to clearly communicate my message. Rebecca listens, provides good perspectives, and is thoughtful.",
-      name: "Gerald A.",
-      verified: true,
+        "I can't say enough good things about Rebecca. She has helped me so much with my relationships and with managing my OCD. She's warm, patient, and easy to talk to, and I never feel judged, even when I'm sharing things that are hard to say out loud. She listens closely, remembers the details, and helps me see situations more clearly. She also gives me practical tools I can actually use between sessions. Working with her has made a real difference in how I handle stress, communicate with the people I love, and deal with intrusive thoughts. I look forward to our sessions and always leave feeling lighter and more in control. If you're looking for a therapist who truly cares and knows how to help, I highly recommend Rebecca!",
+      name: "GM",
+      verified: false,
     },
     {
       quote:
         "Excellent experience. Rebecca is warm, professional. She made me feel comfortable right away. She listened carefully, was very understanding, and took the time to address my concerns without making me feel rushed. I highly recommend her to anyone looking for a compassionate therapist.",
       name: "AF",
+      verified: false,
+    },
+    {
+      quote:
+        "Rebecca is lovely and very helpful.",
+      name: "AB",
+      verified: false,
+    },
+    {
+      quote:
+        "Rebecca Silverman is amazing. She is incredibly insightful, compassionate, professional, very calm and understanding. I never felt judged or pressured to talk. The best way to describe talking to her, listening to her observations and opinions is like I have a very intelligent friend. She encourages journaling, which I share with her, and will actively read and give insight into feelings I wasn’t aware I was dealing with. When I am manic it doesn’t feel like I’m doing or acting wrong. Becca has been able to explained to me that in moments when I feel the “world” is manic I should take a deep breath, relax, that a minute for myself. That bit of advice has made a world of difference in my marriage and my work life. Some times we are too close to our own problems that we can’t see how it affects the world around us. My life is better because I found Rebecca Silverman through Better Health. I can’t thank her enough and my family and friends are thankful too.",
+      name: "JB",
+      verified: false,
+    },
+    {
+      quote:
+        "Rebecca is a great LCSW. I was going through very tough time with some thing that I really needed help on how to relate to my family. She was really able to help me hone in on how to clearly communicate my message which overall allowed me to read to achieve the results I needed. Rebecca, listens provides good perspectives??, and is thoughtful. I bemoan that I’m unable to afford her on a weekly basis?. Rebecca is the crème de la crème among mental health practitioners.",
+      name: "Gerald A.",
       verified: true,
     },
     {
       quote:
-        "Rebecca is great, thoughtful, has good intuition about when to push and when to listen. As a result of couples therapy I've been recommending it to all of my friends, but I find myself actually just recommending her more than couples therapy itself. 11/10.",
-      name: "JB",
+        "It went great.",
+      name: "Matthieu I.",
       verified: true,
     },
   ];
@@ -585,7 +607,7 @@ function Reviews() {
           <strong className="text-text-primary font-medium">4.9</strong> average
           across{" "}
           <span className="underline underline-offset-2 decoration-sand group-hover:text-sage transition-colors">
-            18 verified reviews on Zocdoc
+            20 verified reviews on Zocdoc
           </span>
         </a>
       </p>
@@ -615,7 +637,7 @@ function Reviews() {
           rel="noopener noreferrer"
           className="text-[0.82rem] text-sage underline underline-offset-4 decoration-sand hover:decoration-sage transition-colors"
         >
-          Read all 18 reviews on Zocdoc →
+          Read all 20 reviews on Zocdoc →
         </a>
       </div>
 
